@@ -1,0 +1,1001 @@
+date,merchant,category,amount
+2026-01-01,Local Bakery,Food & Dining,532.33
+2026-01-01,Local Bakery,Food & Dining,942.9
+2026-01-01,Local Bakery,Food & Dining,368.61
+2026-01-02,Zomato,Food & Dining,737.88
+2026-01-02,Zomato,Food & Dining,376.98
+2026-01-03,DMart,Groceries,1674.18
+2026-01-04,Reliance Fresh,Groceries,296.06
+2026-01-04,RTC Bus,Transport,186.65
+2026-01-04,Reliance Fresh,Groceries,766.75
+2026-01-04,Myntra,Shopping,1142.73
+2026-01-05,Darshini Cafe,Food & Dining,862.05
+2026-01-05,BigBasket,Groceries,1321.83
+2026-01-05,Swiggy,Food & Dining,821.24
+2026-01-06,Myntra,Shopping,1715.63
+2026-01-07,Airtel,Utilities,1160.67
+2026-01-07,Kirana Store,Groceries,161.48
+2026-01-07,Uber Auto,Transport,119.85
+2026-01-07,Darshini Cafe,Food & Dining,692.97
+2026-01-08,Kirana Store,Groceries,1911.66
+2026-01-08,Reliance Fresh,Groceries,1946.81
+2026-01-08,Cult Fit,Health & Fitness,645.28
+2026-01-09,Darshini Cafe,Food & Dining,231.59
+2026-01-09,Electricity Board,Utilities,1052.83
+2026-01-10,Broadband,Utilities,989.09
+2026-01-10,Electricity Board,Utilities,843.26
+2026-01-10,Local Bakery,Food & Dining,278.72
+2026-01-11,Cult Fit,Health & Fitness,957.91
+2026-01-12,RTC Bus,Transport,300.98
+2026-01-12,Apollo Pharmacy,Health & Fitness,2592.96
+2026-01-13,Zudio,Shopping,564.81
+2026-01-14,Darshini Cafe,Food & Dining,817.67
+2026-01-14,Metro Rail,Transport,238.01
+2026-01-15,Rapido,Transport,62.49
+2026-01-15,Flipkart,Shopping,567.43
+2026-01-16,Swiggy,Food & Dining,906.16
+2026-01-16,Metro Rail,Transport,71.4
+2026-01-16,Broadband,Utilities,873.48
+2026-01-16,Metro Rail,Transport,316.12
+2026-01-16,Kirana Store,Groceries,1189.68
+2026-01-17,Amazon,Shopping,2116.51
+2026-01-17,BigBasket,Groceries,694.06
+2026-01-17,BigBasket,Groceries,1831.9
+2026-01-18,Kirana Store,Groceries,433.05
+2026-01-19,Zudio,Shopping,847.74
+2026-01-19,Apollo Pharmacy,Health & Fitness,1491.1
+2026-01-20,Swiggy,Food & Dining,344.8
+2026-01-20,Uber Auto,Transport,43.49
+2026-01-20,Darshini Cafe,Food & Dining,88.06
+2026-01-20,Kirana Store,Groceries,547.06
+2026-01-20,Uber Auto,Transport,153.63
+2026-01-21,Zomato,Food & Dining,821.46
+2026-01-21,Reliance Fresh,Groceries,1812.73
+2026-01-22,Clinic,Health & Fitness,1235.34
+2026-01-22,Zomato,Food & Dining,354.57
+2026-01-22,Clinic,Health & Fitness,689.82
+2026-01-23,Flipkart,Shopping,1929.73
+2026-01-23,Swiggy,Food & Dining,827.06
+2026-01-24,Myntra,Shopping,2472.4
+2026-01-24,DMart,Groceries,216.51
+2026-01-25,Swiggy,Food & Dining,287.44
+2026-01-25,Darshini Cafe,Food & Dining,123.97
+2026-01-25,Airtel,Utilities,1334.31
+2026-01-25,BigBasket,Groceries,2417.68
+2026-01-26,Myntra,Shopping,1737.32
+2026-01-26,Local Bakery,Food & Dining,564.94
+2026-01-26,DMart,Groceries,2071.25
+2026-01-26,Swiggy,Food & Dining,332.48
+2026-01-26,Amazon,Shopping,1969.46
+2026-01-27,Uber Auto,Transport,339.73
+2026-01-27,Zomato,Food & Dining,313.56
+2026-01-28,Cult Fit,Health & Fitness,1103.21
+2026-01-28,Zudio,Shopping,2268.66
+2026-01-29,Uber Auto,Transport,231.94
+2026-01-29,DMart,Groceries,696.91
+2026-01-29,RTC Bus,Transport,89.97
+2026-01-30,Darshini Cafe,Food & Dining,123.62
+2026-01-30,Reliance Fresh,Groceries,2502.73
+2026-01-30,Jio,Utilities,665.96
+2026-01-31,Local Bakery,Food & Dining,223.23
+2026-01-31,Cult Fit,Health & Fitness,174.34
+2026-02-01,Uber Auto,Transport,254.38
+2026-02-01,Zudio,Shopping,337.55
+2026-02-02,Zomato,Food & Dining,440.94
+2026-02-02,Kirana Store,Groceries,394.93
+2026-02-02,BigBasket,Groceries,2093.28
+2026-02-03,Metro Rail,Transport,66.01
+2026-02-03,Darshini Cafe,Food & Dining,366.83
+2026-02-04,Reliance Fresh,Groceries,2365.44
+2026-02-04,Local Bakery,Food & Dining,159.37
+2026-02-04,Amazon,Shopping,1873.78
+2026-02-04,Clinic,Health & Fitness,2069.92
+2026-02-05,Zomato,Food & Dining,597.68
+2026-02-05,Reliance Fresh,Groceries,805.09
+2026-02-06,Darshini Cafe,Food & Dining,609.94
+2026-02-06,Broadband,Utilities,1330.76
+2026-02-06,Darshini Cafe,Food & Dining,425.45
+2026-02-06,Zudio,Shopping,1972.29
+2026-02-07,DMart,Groceries,1453.33
+2026-02-07,Local Bakery,Food & Dining,862.36
+2026-02-07,Airtel,Utilities,581.43
+2026-02-07,Metro Rail,Transport,51.66
+2026-02-07,Local Bakery,Food & Dining,94.52
+2026-02-07,Swiggy,Food & Dining,377.37
+2026-02-08,Zomato,Food & Dining,465.52
+2026-02-08,Metro Rail,Transport,177.58
+2026-02-08,RTC Bus,Transport,243.13
+2026-02-08,Local Bakery,Food & Dining,594.95
+2026-02-08,Amazon,Shopping,1476.67
+2026-02-09,Local Bakery,Food & Dining,700.78
+2026-02-09,Zudio,Shopping,862.21
+2026-02-09,Uber Auto,Transport,142.37
+2026-02-10,Kirana Store,Groceries,1489.06
+2026-02-10,Darshini Cafe,Food & Dining,298.03
+2026-02-10,Jio,Utilities,1050.69
+2026-02-10,Local Bakery,Food & Dining,939.8
+2026-02-11,Flipkart,Shopping,1286.36
+2026-02-11,Uber Auto,Transport,146.85
+2026-02-11,Darshini Cafe,Food & Dining,492.01
+2026-02-12,RTC Bus,Transport,233.89
+2026-02-12,Rapido,Transport,261.3
+2026-02-12,Reliance Fresh,Groceries,1522.19
+2026-02-13,Swiggy,Food & Dining,716.76
+2026-02-13,Flipkart,Shopping,1371.28
+2026-02-13,Kirana Store,Groceries,2034.98
+2026-02-14,Apollo Pharmacy,Health & Fitness,1082.49
+2026-02-15,BigBasket,Groceries,1203.05
+2026-02-15,Darshini Cafe,Food & Dining,273.36
+2026-02-15,Kirana Store,Groceries,2244.34
+2026-02-16,Local Bakery,Food & Dining,737.53
+2026-02-16,Uber Auto,Transport,177.75
+2026-02-16,Cult Fit,Health & Fitness,1763.67
+2026-02-16,Swiggy,Food & Dining,729.12
+2026-02-16,Broadband,Utilities,1648.23
+2026-02-16,Swiggy,Food & Dining,217.13
+2026-02-16,Rapido,Transport,117.65
+2026-02-16,Jio,Utilities,1469.07
+2026-02-17,RTC Bus,Transport,96.06
+2026-02-17,DMart,Groceries,2417.39
+2026-02-17,Rapido,Transport,290.99
+2026-02-17,DMart,Groceries,849.7
+2026-02-17,Myntra,Shopping,1125.09
+2026-02-17,RTC Bus,Transport,262.55
+2026-02-17,Cult Fit,Health & Fitness,1743.38
+2026-02-17,Rapido,Transport,146.1
+2026-02-17,Local Bakery,Food & Dining,383.98
+2026-02-18,Reliance Fresh,Groceries,1265.87
+2026-02-19,Local Bakery,Food & Dining,727.79
+2026-02-20,Local Bakery,Food & Dining,805.31
+2026-02-20,Zudio,Shopping,2110.99
+2026-02-20,Apollo Pharmacy,Health & Fitness,1203.98
+2026-02-20,RTC Bus,Transport,109.09
+2026-02-20,Myntra,Shopping,1672.93
+2026-02-21,BigBasket,Groceries,2184.92
+2026-02-21,Darshini Cafe,Food & Dining,840.55
+2026-02-21,Uber Auto,Transport,294.36
+2026-02-22,Zomato,Food & Dining,686.56
+2026-02-22,Uber Auto,Transport,33.54
+2026-02-22,RTC Bus,Transport,126.84
+2026-02-23,Rapido,Transport,303.76
+2026-02-23,BigBasket,Groceries,1553.24
+2026-02-23,BigBasket,Groceries,628.88
+2026-02-23,Jio,Utilities,923.46
+2026-02-23,Zudio,Shopping,629.84
+2026-02-24,Swiggy,Food & Dining,757.23
+2026-02-24,Kirana Store,Groceries,456.01
+2026-02-24,DMart,Groceries,1515.46
+2026-02-24,Swiggy,Food & Dining,513.03
+2026-02-24,Zudio,Shopping,750.64
+2026-02-25,Rapido,Transport,105.81
+2026-02-25,BigBasket,Groceries,1793.59
+2026-02-25,BigBasket,Groceries,1314.71
+2026-02-26,Reliance Fresh,Groceries,1759.42
+2026-02-26,Local Bakery,Food & Dining,755.27
+2026-02-26,Reliance Fresh,Groceries,2219.27
+2026-02-26,Swiggy,Food & Dining,806.65
+2026-02-27,Zomato,Food & Dining,108.03
+2026-02-27,Reliance Fresh,Groceries,448.63
+2026-02-28,Myntra,Shopping,1810.64
+2026-02-28,Local Bakery,Food & Dining,795.24
+2026-02-28,Cult Fit,Health & Fitness,1470.51
+2026-02-28,Rapido,Transport,272.85
+2026-02-28,Apollo Pharmacy,Health & Fitness,1778.97
+2026-03-01,Local Bakery,Food & Dining,671.86
+2026-03-02,Zomato,Food & Dining,565.52
+2026-03-02,Cult Fit,Health & Fitness,1726.32
+2026-03-02,Airtel,Utilities,997.56
+2026-03-02,Darshini Cafe,Food & Dining,635.68
+2026-03-02,Electricity Board,Utilities,657.1
+2026-03-02,Zudio,Shopping,2043.57
+2026-03-02,Electricity Board,Utilities,1456.92
+2026-03-03,Darshini Cafe,Food & Dining,939.69
+2026-03-03,Zomato,Food & Dining,91.02
+2026-03-03,Reliance Fresh,Groceries,2474.15
+2026-03-04,Uber Auto,Transport,111.93
+2026-03-04,Amazon,Shopping,149.65
+2026-03-04,Flipkart,Shopping,225.89
+2026-03-05,Apollo Pharmacy,Health & Fitness,1404.89
+2026-03-05,Myntra,Shopping,2424.99
+2026-03-05,Reliance Fresh,Groceries,1029.15
+2026-03-05,Uber Auto,Transport,202.87
+2026-03-06,Darshini Cafe,Food & Dining,634.95
+2026-03-06,Myntra,Shopping,2531.5
+2026-03-06,BigBasket,Groceries,1670.06
+2026-03-07,Amazon,Shopping,1756.18
+2026-03-07,Local Bakery,Food & Dining,160.02
+2026-03-08,Broadband,Utilities,1192.16
+2026-03-08,Metro Rail,Transport,165.6
+2026-03-08,Amazon,Shopping,611.37
+2026-03-08,Swiggy,Food & Dining,614.6
+2026-03-08,Myntra,Shopping,1318.04
+2026-03-08,Darshini Cafe,Food & Dining,220.01
+2026-03-09,Darshini Cafe,Food & Dining,158.42
+2026-03-09,Myntra,Shopping,336.5
+2026-03-09,Electricity Board,Utilities,1771.98
+2026-03-10,Zudio,Shopping,2308.49
+2026-03-10,Clinic,Health & Fitness,1740.76
+2026-03-11,Reliance Fresh,Groceries,276.49
+2026-03-11,Swiggy,Food & Dining,917.61
+2026-03-11,Local Bakery,Food & Dining,759.05
+2026-03-12,Zomato,Food & Dining,744.82
+2026-03-12,Reliance Fresh,Groceries,504.26
+2026-03-12,BigBasket,Groceries,390.88
+2026-03-12,Zomato,Food & Dining,943.34
+2026-03-13,Local Bakery,Food & Dining,447.04
+2026-03-13,Zomato,Food & Dining,285.96
+2026-03-13,Myntra,Shopping,1369.66
+2026-03-13,Amazon,Shopping,1906.38
+2026-03-13,Swiggy,Food & Dining,734.63
+2026-03-14,BigBasket,Groceries,297.1
+2026-03-14,DMart,Groceries,1990.3
+2026-03-14,Darshini Cafe,Food & Dining,524.42
+2026-03-14,Local Bakery,Food & Dining,368.12
+2026-03-15,Uber Auto,Transport,111.09
+2026-03-15,Reliance Fresh,Groceries,842.35
+2026-03-15,Rapido,Transport,89.69
+2026-03-15,Flipkart,Shopping,2118.32
+2026-03-15,Uber Auto,Transport,127.82
+2026-03-16,BigBasket,Groceries,2569.07
+2026-03-16,Metro Rail,Transport,30.27
+2026-03-17,Flipkart,Shopping,2075.84
+2026-03-17,Clinic,Health & Fitness,705.95
+2026-03-17,Broadband,Utilities,1532.31
+2026-03-18,Zudio,Shopping,1227.44
+2026-03-18,Local Bakery,Food & Dining,110.15
+2026-03-19,Zudio,Shopping,1348.42
+2026-03-19,Myntra,Shopping,1985.54
+2026-03-20,Reliance Fresh,Groceries,1047.31
+2026-03-20,Kirana Store,Groceries,522.37
+2026-03-20,Cult Fit,Health & Fitness,1248.35
+2026-03-20,Apollo Pharmacy,Health & Fitness,2423.0
+2026-03-21,Broadband,Utilities,584.04
+2026-03-21,Zomato,Food & Dining,546.66
+2026-03-21,Myntra,Shopping,382.03
+2026-03-22,Amazon,Shopping,1991.0
+2026-03-22,Kirana Store,Groceries,252.82
+2026-03-23,Swiggy,Food & Dining,687.38
+2026-03-23,Amazon,Shopping,368.33
+2026-03-24,BigBasket,Groceries,1958.25
+2026-03-24,Zudio,Shopping,2145.89
+2026-03-25,BigBasket,Groceries,1038.05
+2026-03-25,Zomato,Food & Dining,482.17
+2026-03-25,Apollo Pharmacy,Health & Fitness,2540.99
+2026-03-25,DMart,Groceries,2512.51
+2026-03-25,Flipkart,Shopping,1933.18
+2026-03-25,Swiggy,Food & Dining,511.88
+2026-03-25,Amazon,Shopping,1239.19
+2026-03-26,Broadband,Utilities,1560.6
+2026-03-26,Darshini Cafe,Food & Dining,125.05
+2026-03-26,Airtel,Utilities,1038.13
+2026-03-27,Kirana Store,Groceries,1830.62
+2026-03-27,DMart,Groceries,1198.0
+2026-03-27,Rapido,Transport,145.86
+2026-03-27,Rapido,Transport,46.22
+2026-03-28,Broadband,Utilities,1287.93
+2026-03-28,Darshini Cafe,Food & Dining,759.24
+2026-03-28,Reliance Fresh,Groceries,1549.17
+2026-03-29,Jio,Utilities,561.78
+2026-03-29,Darshini Cafe,Food & Dining,777.15
+2026-03-29,Reliance Fresh,Groceries,1753.66
+2026-03-29,Local Bakery,Food & Dining,536.08
+2026-03-30,Zomato,Food & Dining,604.09
+2026-03-30,Zudio,Shopping,2348.72
+2026-03-30,DMart,Groceries,598.05
+2026-03-31,Local Bakery,Food & Dining,615.5
+2026-03-31,Uber Auto,Transport,90.26
+2026-03-31,Airtel,Utilities,926.25
+2026-03-31,Amazon,Shopping,1635.17
+2026-04-01,Myntra,Shopping,2479.2
+2026-04-01,Apollo Pharmacy,Health & Fitness,706.65
+2026-04-01,Jio,Utilities,1392.98
+2026-04-02,Rapido,Transport,123.24
+2026-04-02,Broadband,Utilities,459.63
+2026-04-02,DMart,Groceries,2423.34
+2026-04-03,BigBasket,Groceries,2592.42
+2026-04-03,Kirana Store,Groceries,1636.08
+2026-04-04,Local Bakery,Food & Dining,123.75
+2026-04-04,Myntra,Shopping,1613.92
+2026-04-05,Swiggy,Food & Dining,934.07
+2026-04-06,Apollo Pharmacy,Health & Fitness,2506.94
+2026-04-07,Rapido,Transport,343.75
+2026-04-07,RTC Bus,Transport,168.56
+2026-04-07,Darshini Cafe,Food & Dining,210.44
+2026-04-08,Zudio,Shopping,353.93
+2026-04-08,Kirana Store,Groceries,2406.23
+2026-04-08,Swiggy,Food & Dining,96.48
+2026-04-09,Swiggy,Food & Dining,354.53
+2026-04-09,Jio,Utilities,623.79
+2026-04-09,Local Bakery,Food & Dining,912.88
+2026-04-10,Uber Auto,Transport,144.55
+2026-04-12,Darshini Cafe,Food & Dining,318.36
+2026-04-13,Amazon,Shopping,2145.13
+2026-04-13,Cult Fit,Health & Fitness,424.14
+2026-04-13,BigBasket,Groceries,843.16
+2026-04-13,Uber Auto,Transport,233.86
+2026-04-13,Local Bakery,Food & Dining,164.38
+2026-04-13,Jio,Utilities,613.78
+2026-04-14,Swiggy,Food & Dining,198.42
+2026-04-15,Rapido,Transport,242.66
+2026-04-15,Darshini Cafe,Food & Dining,678.12
+2026-04-15,DMart,Groceries,782.3
+2026-04-15,Electricity Board,Utilities,855.43
+2026-04-16,Metro Rail,Transport,115.46
+2026-04-16,Zomato,Food & Dining,787.77
+2026-04-16,BigBasket,Groceries,1404.02
+2026-04-16,Reliance Fresh,Groceries,1844.08
+2026-04-17,Cult Fit,Health & Fitness,1831.79
+2026-04-18,Flipkart,Shopping,2022.06
+2026-04-19,RTC Bus,Transport,321.77
+2026-04-19,BigBasket,Groceries,1745.49
+2026-04-19,Uber Auto,Transport,185.78
+2026-04-19,Reliance Fresh,Groceries,2124.98
+2026-04-19,Jio,Utilities,1400.85
+2026-04-20,Kirana Store,Groceries,621.13
+2026-04-20,Airtel,Utilities,1014.69
+2026-04-20,Rapido,Transport,320.2
+2026-04-21,Metro Rail,Transport,336.09
+2026-04-21,Darshini Cafe,Food & Dining,114.65
+2026-04-21,Airtel,Utilities,1553.72
+2026-04-22,Clinic,Health & Fitness,2009.41
+2026-04-23,Kirana Store,Groceries,1234.04
+2026-04-23,BigBasket,Groceries,2593.37
+2026-04-23,Apollo Pharmacy,Health & Fitness,1547.72
+2026-04-24,Clinic,Health & Fitness,1706.32
+2026-04-25,Local Bakery,Food & Dining,817.13
+2026-04-25,DMart,Groceries,745.93
+2026-04-25,RTC Bus,Transport,299.4
+2026-04-26,Electricity Board,Utilities,1509.65
+2026-04-26,DMart,Groceries,2580.8
+2026-04-26,Darshini Cafe,Food & Dining,899.09
+2026-04-26,Zomato,Food & Dining,669.59
+2026-04-26,Zudio,Shopping,2380.49
+2026-04-27,BigBasket,Groceries,672.85
+2026-04-27,Darshini Cafe,Food & Dining,729.69
+2026-04-27,Local Bakery,Food & Dining,440.02
+2026-04-27,Myntra,Shopping,453.28
+2026-04-28,Flipkart,Shopping,1625.52
+2026-04-29,Zomato,Food & Dining,413.24
+2026-04-29,Reliance Fresh,Groceries,1263.65
+2026-04-30,Local Bakery,Food & Dining,824.73
+2026-04-30,Broadband,Utilities,1100.55
+2026-05-01,DMart,Groceries,2320.4
+2026-05-01,Local Bakery,Food & Dining,824.24
+2026-05-01,Clinic,Health & Fitness,1301.13
+2026-05-01,Kirana Store,Groceries,315.5
+2026-05-02,Electricity Board,Utilities,751.95
+2026-05-02,Zomato,Food & Dining,333.76
+2026-05-03,Jio,Utilities,559.89
+2026-05-04,Apollo Pharmacy,Health & Fitness,1905.79
+2026-05-04,Darshini Cafe,Food & Dining,576.48
+2026-05-04,Airtel,Utilities,608.33
+2026-05-04,Zomato,Food & Dining,246.98
+2026-05-04,Darshini Cafe,Food & Dining,299.83
+2026-05-05,Jio,Utilities,375.2
+2026-05-05,Reliance Fresh,Groceries,1399.66
+2026-05-06,Swiggy,Food & Dining,936.02
+2026-05-06,Airtel,Utilities,1410.55
+2026-05-07,Metro Rail,Transport,174.7
+2026-05-07,Apollo Pharmacy,Health & Fitness,858.32
+2026-05-07,Metro Rail,Transport,115.01
+2026-05-08,Cult Fit,Health & Fitness,781.68
+2026-05-08,Uber Auto,Transport,337.87
+2026-05-08,Apollo Pharmacy,Health & Fitness,1750.85
+2026-05-08,Zomato,Food & Dining,207.23
+2026-05-08,RTC Bus,Transport,339.73
+2026-05-08,Myntra,Shopping,202.02
+2026-05-09,Clinic,Health & Fitness,2528.27
+2026-05-09,Zudio,Shopping,2365.23
+2026-05-09,Clinic,Health & Fitness,1252.95
+2026-05-09,Amazon,Shopping,249.41
+2026-05-09,Zomato,Food & Dining,565.53
+2026-05-11,Rapido,Transport,146.65
+2026-05-12,Zomato,Food & Dining,875.22
+2026-05-12,Apollo Pharmacy,Health & Fitness,654.82
+2026-05-12,BigBasket,Groceries,2013.13
+2026-05-12,Electricity Board,Utilities,1480.32
+2026-05-12,Swiggy,Food & Dining,640.57
+2026-05-13,Reliance Fresh,Groceries,1130.93
+2026-05-14,Airtel,Utilities,1280.18
+2026-05-14,BigBasket,Groceries,1011.92
+2026-05-15,Apollo Pharmacy,Health & Fitness,2041.91
+2026-05-15,Cult Fit,Health & Fitness,984.47
+2026-05-16,Apollo Pharmacy,Health & Fitness,1428.63
+2026-05-16,Local Bakery,Food & Dining,886.07
+2026-05-16,Jio,Utilities,472.26
+2026-05-16,Myntra,Shopping,1450.7
+2026-05-16,RTC Bus,Transport,93.15
+2026-05-16,BigBasket,Groceries,1271.41
+2026-05-17,BigBasket,Groceries,2091.44
+2026-05-18,Swiggy,Food & Dining,581.33
+2026-05-18,Metro Rail,Transport,122.87
+2026-05-19,Darshini Cafe,Food & Dining,798.62
+2026-05-19,Kirana Store,Groceries,565.94
+2026-05-20,Zomato,Food & Dining,325.13
+2026-05-20,Broadband,Utilities,1050.21
+2026-05-20,Swiggy,Food & Dining,465.51
+2026-05-20,Flipkart,Shopping,428.7
+2026-05-20,Local Bakery,Food & Dining,535.75
+2026-05-21,DMart,Groceries,727.33
+2026-05-21,Jio,Utilities,367.32
+2026-05-21,Clinic,Health & Fitness,833.72
+2026-05-21,Metro Rail,Transport,154.31
+2026-05-22,Myntra,Shopping,2270.28
+2026-05-22,Rapido,Transport,193.9
+2026-05-23,Zudio,Shopping,1984.98
+2026-05-23,Myntra,Shopping,2306.45
+2026-05-23,Rapido,Transport,106.12
+2026-05-23,Zomato,Food & Dining,152.73
+2026-05-24,Swiggy,Food & Dining,862.4
+2026-05-24,Apollo Pharmacy,Health & Fitness,350.71
+2026-05-24,Flipkart,Shopping,2210.26
+2026-05-25,DMart,Groceries,1920.61
+2026-05-25,Electricity Board,Utilities,745.4
+2026-05-26,Flipkart,Shopping,511.21
+2026-05-26,Kirana Store,Groceries,744.95
+2026-05-26,Airtel,Utilities,424.9
+2026-05-27,Zomato,Food & Dining,390.57
+2026-05-27,Kirana Store,Groceries,1450.99
+2026-05-27,Jio,Utilities,1324.77
+2026-05-28,Uber Auto,Transport,240.34
+2026-05-29,Zomato,Food & Dining,937.14
+2026-05-29,Uber Auto,Transport,62.43
+2026-05-29,Apollo Pharmacy,Health & Fitness,224.32
+2026-05-30,Cult Fit,Health & Fitness,1942.49
+2026-05-30,Amazon,Shopping,201.08
+2026-05-30,BigBasket,Groceries,837.55
+2026-05-31,Swiggy,Food & Dining,391.86
+2026-05-31,Myntra,Shopping,169.79
+2026-05-31,Amazon,Shopping,362.06
+2026-05-31,Reliance Fresh,Groceries,1233.06
+2026-06-01,Uber Auto,Transport,205.18
+2026-06-01,Darshini Cafe,Food & Dining,346.65
+2026-06-01,Kirana Store,Groceries,497.98
+2026-06-01,Kirana Store,Groceries,1722.5
+2026-06-01,Reliance Fresh,Groceries,1357.25
+2026-06-01,Uber Auto,Transport,77.12
+2026-06-01,Swiggy,Food & Dining,257.48
+2026-06-02,Zudio,Shopping,1244.79
+2026-06-03,Zomato,Food & Dining,865.98
+2026-06-03,Electricity Board,Utilities,1576.89
+2026-06-03,Apollo Pharmacy,Health & Fitness,1816.42
+2026-06-03,Amazon,Shopping,915.25
+2026-06-03,RTC Bus,Transport,109.55
+2026-06-04,Local Bakery,Food & Dining,644.84
+2026-06-04,Metro Rail,Transport,76.67
+2026-06-05,RTC Bus,Transport,118.25
+2026-06-06,Metro Rail,Transport,240.79
+2026-06-07,Darshini Cafe,Food & Dining,288.32
+2026-06-07,Swiggy,Food & Dining,466.92
+2026-06-08,DMart,Groceries,2075.75
+2026-06-08,Electricity Board,Utilities,1751.51
+2026-06-08,RTC Bus,Transport,252.07
+2026-06-09,Swiggy,Food & Dining,580.94
+2026-06-09,Zomato,Food & Dining,559.23
+2026-06-09,Darshini Cafe,Food & Dining,192.17
+2026-06-11,Kirana Store,Groceries,2423.97
+2026-06-11,Metro Rail,Transport,298.65
+2026-06-12,Darshini Cafe,Food & Dining,194.83
+2026-06-12,Clinic,Health & Fitness,552.02
+2026-06-12,DMart,Groceries,1422.98
+2026-06-13,Darshini Cafe,Food & Dining,856.93
+2026-06-13,DMart,Groceries,1776.24
+2026-06-13,Darshini Cafe,Food & Dining,226.06
+2026-06-14,Amazon,Shopping,1620.41
+2026-06-14,Electricity Board,Utilities,727.41
+2026-06-14,Cult Fit,Health & Fitness,788.16
+2026-06-14,RTC Bus,Transport,270.98
+2026-06-14,Local Bakery,Food & Dining,289.58
+2026-06-14,Amazon,Shopping,1394.46
+2026-06-15,Electricity Board,Utilities,1577.42
+2026-06-15,Metro Rail,Transport,328.79
+2026-06-16,Zomato,Food & Dining,813.28
+2026-06-16,Reliance Fresh,Groceries,1052.62
+2026-06-17,Reliance Fresh,Groceries,2429.79
+2026-06-17,Cult Fit,Health & Fitness,193.47
+2026-06-17,Flipkart,Shopping,334.24
+2026-06-17,Zudio,Shopping,908.78
+2026-06-18,Broadband,Utilities,717.18
+2026-06-18,Clinic,Health & Fitness,1781.63
+2026-06-18,Darshini Cafe,Food & Dining,342.69
+2026-06-18,Jio,Utilities,835.65
+2026-06-19,Broadband,Utilities,1748.54
+2026-06-19,Myntra,Shopping,1276.5
+2026-06-19,Flipkart,Shopping,1014.78
+2026-06-19,Local Bakery,Food & Dining,112.96
+2026-06-20,Swiggy,Food & Dining,750.87
+2026-06-20,Amazon,Shopping,322.12
+2026-06-20,Local Bakery,Food & Dining,812.2
+2026-06-21,Swiggy,Food & Dining,768.5
+2026-06-21,DMart,Groceries,825.71
+2026-06-21,DMart,Groceries,123.63
+2026-06-22,Myntra,Shopping,2293.45
+2026-06-22,Rapido,Transport,202.88
+2026-06-22,Airtel,Utilities,751.95
+2026-06-23,Swiggy,Food & Dining,98.3
+2026-06-23,Cult Fit,Health & Fitness,2114.5
+2026-06-23,Electricity Board,Utilities,825.89
+2026-06-23,Darshini Cafe,Food & Dining,272.77
+2026-06-23,Uber Auto,Transport,245.64
+2026-06-23,Myntra,Shopping,1593.2
+2026-06-23,Jio,Utilities,1078.17
+2026-06-23,Amazon,Shopping,387.26
+2026-06-24,Kirana Store,Groceries,577.22
+2026-06-24,Zudio,Shopping,2436.94
+2026-06-24,Zomato,Food & Dining,904.47
+2026-06-24,Reliance Fresh,Groceries,1898.01
+2026-06-25,Local Bakery,Food & Dining,857.91
+2026-06-25,Jio,Utilities,1389.55
+2026-06-26,Airtel,Utilities,944.3
+2026-06-26,Swiggy,Food & Dining,289.78
+2026-06-26,Flipkart,Shopping,2538.93
+2026-06-26,DMart,Groceries,2455.13
+2026-06-26,Reliance Fresh,Groceries,2594.3
+2026-06-26,Uber Auto,Transport,321.62
+2026-06-26,Airtel,Utilities,1512.08
+2026-06-27,Apollo Pharmacy,Health & Fitness,2411.54
+2026-06-28,Reliance Fresh,Groceries,2304.54
+2026-06-28,Reliance Fresh,Groceries,990.73
+2026-06-28,Kirana Store,Groceries,1510.01
+2026-06-28,Zomato,Food & Dining,351.34
+2026-06-29,Darshini Cafe,Food & Dining,638.09
+2026-06-29,Airtel,Utilities,635.56
+2026-06-29,Kirana Store,Groceries,2508.86
+2026-06-30,Myntra,Shopping,1378.2
+2026-06-30,RTC Bus,Transport,202.45
+2026-06-30,RTC Bus,Transport,224.83
+2026-06-30,DMart,Groceries,1514.45
+2026-07-01,Swiggy,Food & Dining,758.7
+2026-07-01,Zomato,Food & Dining,774.11
+2026-07-01,Cult Fit,Health & Fitness,2439.31
+2026-07-03,RTC Bus,Transport,93.27
+2026-07-03,Swiggy,Food & Dining,767.29
+2026-07-03,Local Bakery,Food & Dining,521.36
+2026-07-04,DMart,Groceries,129.46
+2026-07-05,Local Bakery,Food & Dining,526.52
+2026-07-05,Darshini Cafe,Food & Dining,413.08
+2026-07-05,Jio,Utilities,1062.64
+2026-07-05,Zomato,Food & Dining,561.3
+2026-07-06,Amazon,Shopping,1189.62
+2026-07-06,Reliance Fresh,Groceries,1044.67
+2026-07-06,Zudio,Shopping,402.44
+2026-07-06,Uber Auto,Transport,257.67
+2026-07-07,Broadband,Utilities,366.91
+2026-07-07,Amazon,Shopping,928.44
+2026-07-07,Zudio,Shopping,1474.96
+2026-07-08,BigBasket,Groceries,536.12
+2026-07-09,Uber Auto,Transport,47.41
+2026-07-09,Local Bakery,Food & Dining,663.32
+2026-07-09,Local Bakery,Food & Dining,242.33
+2026-07-10,Jio,Utilities,1032.67
+2026-07-11,Local Bakery,Food & Dining,300.68
+2026-07-11,Cult Fit,Health & Fitness,2091.35
+2026-07-11,Kirana Store,Groceries,2582.28
+2026-07-11,Local Bakery,Food & Dining,132.59
+2026-07-11,Myntra,Shopping,1867.25
+2026-07-12,Uber Auto,Transport,51.08
+2026-07-12,DMart,Groceries,2293.83
+2026-07-13,Local Bakery,Food & Dining,144.35
+2026-07-13,Zomato,Food & Dining,346.94
+2026-07-13,Airtel,Utilities,359.99
+2026-07-14,RTC Bus,Transport,56.43
+2026-07-14,Myntra,Shopping,809.37
+2026-07-14,Metro Rail,Transport,198.09
+2026-07-14,BigBasket,Groceries,1276.3
+2026-07-15,Myntra,Shopping,2282.97
+2026-07-15,BigBasket,Groceries,2586.68
+2026-07-15,Amazon,Shopping,2038.18
+2026-07-15,DMart,Groceries,2059.15
+2026-07-16,Reliance Fresh,Groceries,1346.06
+2026-07-16,Flipkart,Shopping,1743.87
+2026-07-17,Airtel,Utilities,871.81
+2026-07-17,Airtel,Utilities,956.77
+2026-07-17,RTC Bus,Transport,108.39
+2026-07-18,Reliance Fresh,Groceries,722.29
+2026-07-18,Myntra,Shopping,1750.65
+2026-07-19,RTC Bus,Transport,134.24
+2026-07-19,Swiggy,Food & Dining,839.8
+2026-07-19,Zomato,Food & Dining,355.51
+2026-07-20,Clinic,Health & Fitness,2229.88
+2026-07-21,Metro Rail,Transport,184.07
+2026-07-21,Swiggy,Food & Dining,267.56
+2026-07-22,Rapido,Transport,67.54
+2026-07-22,Airtel,Utilities,711.0
+2026-07-22,Kirana Store,Groceries,2149.58
+2026-07-22,Myntra,Shopping,751.05
+2026-07-22,Kirana Store,Groceries,192.4
+2026-07-23,Cult Fit,Health & Fitness,2454.85
+2026-07-23,DMart,Groceries,804.19
+2026-07-23,Myntra,Shopping,2074.14
+2026-07-23,Jio,Utilities,1672.6
+2026-07-24,Electricity Board,Utilities,1792.72
+2026-07-25,Local Bakery,Food & Dining,450.86
+2026-07-25,RTC Bus,Transport,155.08
+2026-07-26,Jio,Utilities,478.95
+2026-07-26,Swiggy,Food & Dining,832.47
+2026-07-26,DMart,Groceries,1398.72
+2026-07-27,Apollo Pharmacy,Health & Fitness,2239.41
+2026-07-28,Amazon,Shopping,1324.39
+2026-07-28,BigBasket,Groceries,419.43
+2026-07-29,Swiggy,Food & Dining,471.94
+2026-07-29,Myntra,Shopping,1788.98
+2026-07-29,Swiggy,Food & Dining,100.8
+2026-07-29,Metro Rail,Transport,251.59
+2026-07-31,Metro Rail,Transport,249.41
+2026-07-31,Zomato,Food & Dining,341.44
+2026-07-31,Clinic,Health & Fitness,2520.11
+2026-07-31,Clinic,Health & Fitness,1858.1
+2026-07-31,Metro Rail,Transport,185.25
+2026-07-31,Local Bakery,Food & Dining,111.17
+2026-08-01,Uber Auto,Transport,45.24
+2026-08-01,Zudio,Shopping,1929.44
+2026-08-01,Uber Auto,Transport,113.78
+2026-08-01,Cult Fit,Health & Fitness,1860.81
+2026-08-01,BigBasket,Groceries,2402.96
+2026-08-01,Kirana Store,Groceries,1881.15
+2026-08-01,Myntra,Shopping,491.11
+2026-08-02,RTC Bus,Transport,214.7
+2026-08-02,Electricity Board,Utilities,911.8
+2026-08-03,Uber Auto,Transport,199.92
+2026-08-03,Clinic,Health & Fitness,676.8
+2026-08-03,Cult Fit,Health & Fitness,1123.41
+2026-08-04,DMart,Groceries,2159.38
+2026-08-04,Darshini Cafe,Food & Dining,765.64
+2026-08-04,BigBasket,Groceries,1760.93
+2026-08-05,BigBasket,Groceries,1139.53
+2026-08-05,Flipkart,Shopping,1847.55
+2026-08-05,Broadband,Utilities,1352.42
+2026-08-06,Rapido,Transport,348.91
+2026-08-07,Kirana Store,Groceries,1397.9
+2026-08-07,Rapido,Transport,265.03
+2026-08-08,Reliance Fresh,Groceries,1745.6
+2026-08-08,Kirana Store,Groceries,2514.01
+2026-08-09,Metro Rail,Transport,66.42
+2026-08-10,Kirana Store,Groceries,580.63
+2026-08-10,Airtel,Utilities,1292.23
+2026-08-10,Kirana Store,Groceries,904.68
+2026-08-11,Reliance Fresh,Groceries,556.82
+2026-08-11,BigBasket,Groceries,2322.18
+2026-08-12,Electricity Board,Utilities,1208.92
+2026-08-12,Zomato,Food & Dining,768.9
+2026-08-13,BigBasket,Groceries,428.4
+2026-08-13,Darshini Cafe,Food & Dining,846.34
+2026-08-13,Zomato,Food & Dining,942.16
+2026-08-13,Amazon,Shopping,228.36
+2026-08-13,Jio,Utilities,1496.33
+2026-08-14,Uber Auto,Transport,315.76
+2026-08-14,Jio,Utilities,922.85
+2026-08-14,Rapido,Transport,133.79
+2026-08-14,RTC Bus,Transport,202.56
+2026-08-14,Kirana Store,Groceries,234.01
+2026-08-15,BigBasket,Groceries,1639.38
+2026-08-15,Uber Auto,Transport,230.2
+2026-08-15,Clinic,Health & Fitness,2252.71
+2026-08-16,Metro Rail,Transport,223.44
+2026-08-17,Swiggy,Food & Dining,600.07
+2026-08-17,Reliance Fresh,Groceries,1047.82
+2026-08-18,Local Bakery,Food & Dining,615.35
+2026-08-19,Local Bakery,Food & Dining,305.5
+2026-08-19,DMart,Groceries,376.68
+2026-08-19,Metro Rail,Transport,312.5
+2026-08-19,Reliance Fresh,Groceries,2473.08
+2026-08-19,Swiggy,Food & Dining,817.01
+2026-08-19,Reliance Fresh,Groceries,1588.66
+2026-08-19,RTC Bus,Transport,173.65
+2026-08-20,Kirana Store,Groceries,910.9
+2026-08-20,Metro Rail,Transport,125.2
+2026-08-20,Rapido,Transport,286.56
+2026-08-20,BigBasket,Groceries,374.15
+2026-08-21,Metro Rail,Transport,26.05
+2026-08-21,Metro Rail,Transport,131.22
+2026-08-21,BigBasket,Groceries,791.87
+2026-08-21,RTC Bus,Transport,53.62
+2026-08-21,Local Bakery,Food & Dining,376.58
+2026-08-21,DMart,Groceries,447.22
+2026-08-21,Darshini Cafe,Food & Dining,906.72
+2026-08-21,Apollo Pharmacy,Health & Fitness,1638.5
+2026-08-22,DMart,Groceries,1147.81
+2026-08-22,Apollo Pharmacy,Health & Fitness,450.68
+2026-08-22,Darshini Cafe,Food & Dining,713.21
+2026-08-22,Reliance Fresh,Groceries,2476.88
+2026-08-23,Apollo Pharmacy,Health & Fitness,1660.47
+2026-08-23,Flipkart,Shopping,1715.48
+2026-08-23,Clinic,Health & Fitness,2517.38
+2026-08-23,Darshini Cafe,Food & Dining,617.11
+2026-08-24,Metro Rail,Transport,321.44
+2026-08-24,Kirana Store,Groceries,537.22
+2026-08-24,Local Bakery,Food & Dining,571.55
+2026-08-24,Flipkart,Shopping,744.96
+2026-08-25,Zudio,Shopping,1559.22
+2026-08-25,Cult Fit,Health & Fitness,2028.21
+2026-08-26,Amazon,Shopping,2552.43
+2026-08-26,Amazon,Shopping,1033.32
+2026-08-27,Rapido,Transport,168.58
+2026-08-27,Kirana Store,Groceries,1200.22
+2026-08-27,Kirana Store,Groceries,1806.67
+2026-08-27,Apollo Pharmacy,Health & Fitness,2267.76
+2026-08-27,Local Bakery,Food & Dining,309.16
+2026-08-28,Clinic,Health & Fitness,796.64
+2026-08-29,Amazon,Shopping,1407.03
+2026-08-30,Uber Auto,Transport,104.21
+2026-08-30,Darshini Cafe,Food & Dining,685.58
+2026-08-30,Darshini Cafe,Food & Dining,167.47
+2026-08-30,Apollo Pharmacy,Health & Fitness,198.7
+2026-08-30,Swiggy,Food & Dining,396.66
+2026-08-30,Myntra,Shopping,1432.99
+2026-08-30,Local Bakery,Food & Dining,505.51
+2026-08-30,DMart,Groceries,2325.78
+2026-08-31,Rapido,Transport,254.2
+2026-08-31,Myntra,Shopping,2380.56
+2026-09-01,Reliance Fresh,Groceries,1721.84
+2026-09-01,BigBasket,Groceries,2143.06
+2026-09-02,Local Bakery,Food & Dining,85.13
+2026-09-02,BigBasket,Groceries,1423.18
+2026-09-02,Local Bakery,Food & Dining,645.97
+2026-09-02,Metro Rail,Transport,48.02
+2026-09-02,Kirana Store,Groceries,2103.75
+2026-09-03,Local Bakery,Food & Dining,537.36
+2026-09-03,Amazon,Shopping,638.04
+2026-09-03,Swiggy,Food & Dining,875.56
+2026-09-03,Apollo Pharmacy,Health & Fitness,899.17
+2026-09-04,Reliance Fresh,Groceries,939.9
+2026-09-05,Uber Auto,Transport,59.66
+2026-09-05,BigBasket,Groceries,727.3
+2026-09-06,Cult Fit,Health & Fitness,2003.54
+2026-09-07,Jio,Utilities,628.35
+2026-09-07,Kirana Store,Groceries,159.01
+2026-09-07,Airtel,Utilities,798.28
+2026-09-07,Uber Auto,Transport,39.25
+2026-09-08,BigBasket,Groceries,1428.73
+2026-09-08,Cult Fit,Health & Fitness,1010.94
+2026-09-09,Local Bakery,Food & Dining,278.48
+2026-09-09,Cult Fit,Health & Fitness,2503.74
+2026-09-09,BigBasket,Groceries,2078.97
+2026-09-11,RTC Bus,Transport,301.56
+2026-09-11,Amazon,Shopping,1077.0
+2026-09-11,Local Bakery,Food & Dining,836.39
+2026-09-12,Metro Rail,Transport,249.92
+2026-09-12,RTC Bus,Transport,313.92
+2026-09-12,BigBasket,Groceries,177.48
+2026-09-12,Swiggy,Food & Dining,476.02
+2026-09-12,DMart,Groceries,1968.19
+2026-09-13,Zomato,Food & Dining,530.44
+2026-09-13,Zomato,Food & Dining,946.49
+2026-09-13,Airtel,Utilities,1567.84
+2026-09-13,Reliance Fresh,Groceries,130.76
+2026-09-14,Electricity Board,Utilities,1442.71
+2026-09-15,DMart,Groceries,1709.65
+2026-09-15,DMart,Groceries,1789.85
+2026-09-15,Swiggy,Food & Dining,576.96
+2026-09-15,Reliance Fresh,Groceries,1465.38
+2026-09-16,Kirana Store,Groceries,1621.46
+2026-09-16,BigBasket,Groceries,2305.85
+2026-09-17,Flipkart,Shopping,887.03
+2026-09-17,RTC Bus,Transport,275.53
+2026-09-17,Rapido,Transport,294.19
+2026-09-17,Local Bakery,Food & Dining,329.24
+2026-09-17,Apollo Pharmacy,Health & Fitness,672.31
+2026-09-18,Darshini Cafe,Food & Dining,693.71
+2026-09-19,Myntra,Shopping,1690.4
+2026-09-19,Swiggy,Food & Dining,705.33
+2026-09-20,Local Bakery,Food & Dining,208.19
+2026-09-20,Local Bakery,Food & Dining,97.45
+2026-09-21,Myntra,Shopping,710.25
+2026-09-21,Darshini Cafe,Food & Dining,568.64
+2026-09-21,Myntra,Shopping,2082.9
+2026-09-22,Kirana Store,Groceries,1239.69
+2026-09-22,Zomato,Food & Dining,933.83
+2026-09-22,Airtel,Utilities,1532.99
+2026-09-23,Broadband,Utilities,984.94
+2026-09-23,Zomato,Food & Dining,671.58
+2026-09-24,Darshini Cafe,Food & Dining,501.6
+2026-09-24,Clinic,Health & Fitness,540.57
+2026-09-24,Reliance Fresh,Groceries,1317.66
+2026-09-25,Metro Rail,Transport,148.62
+2026-09-25,BigBasket,Groceries,2533.34
+2026-09-25,Myntra,Shopping,384.05
+2026-09-26,Swiggy,Food & Dining,927.95
+2026-09-26,Clinic,Health & Fitness,1344.9
+2026-09-26,DMart,Groceries,203.88
+2026-09-27,Local Bakery,Food & Dining,178.87
+2026-09-27,Uber Auto,Transport,241.82
+2026-09-27,Amazon,Shopping,351.76
+2026-09-27,Airtel,Utilities,969.57
+2026-09-28,Swiggy,Food & Dining,853.19
+2026-09-29,Metro Rail,Transport,158.92
+2026-09-29,Flipkart,Shopping,1364.45
+2026-09-29,Kirana Store,Groceries,859.92
+2026-09-30,Flipkart,Shopping,817.09
+2026-10-01,Clinic,Health & Fitness,186.88
+2026-10-01,BigBasket,Groceries,1062.42
+2026-10-01,BigBasket,Groceries,2144.39
+2026-10-01,RTC Bus,Transport,89.81
+2026-10-01,Kirana Store,Groceries,829.1
+2026-10-01,RTC Bus,Transport,26.92
+2026-10-02,Clinic,Health & Fitness,160.76
+2026-10-02,Clinic,Health & Fitness,1592.67
+2026-10-02,Uber Auto,Transport,248.3
+2026-10-02,Darshini Cafe,Food & Dining,845.72
+2026-10-03,Metro Rail,Transport,152.74
+2026-10-03,Metro Rail,Transport,178.89
+2026-10-03,Apollo Pharmacy,Health & Fitness,1442.35
+2026-10-04,Reliance Fresh,Groceries,1993.06
+2026-10-04,Jio,Utilities,497.6
+2026-10-04,Metro Rail,Transport,95.61
+2026-10-04,Kirana Store,Groceries,942.69
+2026-10-05,Myntra,Shopping,1265.7
+2026-10-05,Uber Auto,Transport,36.67
+2026-10-05,RTC Bus,Transport,348.09
+2026-10-05,Zudio,Shopping,886.45
+2026-10-06,Darshini Cafe,Food & Dining,864.48
+2026-10-06,Uber Auto,Transport,178.85
+2026-10-06,Cult Fit,Health & Fitness,1171.84
+2026-10-06,Kirana Store,Groceries,211.18
+2026-10-06,BigBasket,Groceries,2161.74
+2026-10-07,Swiggy,Food & Dining,155.64
+2026-10-07,Zomato,Food & Dining,111.34
+2026-10-07,BigBasket,Groceries,511.78
+2026-10-07,Zomato,Food & Dining,335.58
+2026-10-07,Apollo Pharmacy,Health & Fitness,2006.0
+2026-10-08,Broadband,Utilities,968.32
+2026-10-08,Flipkart,Shopping,1414.52
+2026-10-08,Darshini Cafe,Food & Dining,828.82
+2026-10-09,Local Bakery,Food & Dining,323.36
+2026-10-09,Myntra,Shopping,2545.22
+2026-10-09,Reliance Fresh,Groceries,186.75
+2026-10-09,Kirana Store,Groceries,1386.8
+2026-10-10,BigBasket,Groceries,2011.92
+2026-10-10,Swiggy,Food & Dining,707.13
+2026-10-10,Rapido,Transport,42.49
+2026-10-11,Myntra,Shopping,862.46
+2026-10-11,BigBasket,Groceries,2437.05
+2026-10-11,BigBasket,Groceries,1539.25
+2026-10-11,Metro Rail,Transport,44.82
+2026-10-12,Rapido,Transport,28.3
+2026-10-12,Metro Rail,Transport,44.49
+2026-10-12,Zomato,Food & Dining,225.17
+2026-10-13,Local Bakery,Food & Dining,398.22
+2026-10-14,Cult Fit,Health & Fitness,1054.16
+2026-10-14,RTC Bus,Transport,175.27
+2026-10-14,RTC Bus,Transport,319.19
+2026-10-14,BigBasket,Groceries,1177.4
+2026-10-14,Darshini Cafe,Food & Dining,743.74
+2026-10-15,DMart,Groceries,613.12
+2026-10-15,Kirana Store,Groceries,143.98
+2026-10-15,Kirana Store,Groceries,2536.88
+2026-10-15,Local Bakery,Food & Dining,519.73
+2026-10-15,BigBasket,Groceries,1725.41
+2026-10-15,Amazon,Shopping,1084.44
+2026-10-15,Local Bakery,Food & Dining,796.61
+2026-10-16,Swiggy,Food & Dining,904.55
+2026-10-16,Zomato,Food & Dining,905.74
+2026-10-16,Kirana Store,Groceries,2004.5
+2026-10-16,Electricity Board,Utilities,360.83
+2026-10-16,Airtel,Utilities,467.43
+2026-10-16,RTC Bus,Transport,344.67
+2026-10-16,Jio,Utilities,1722.5
+2026-10-17,RTC Bus,Transport,279.36
+2026-10-17,Zomato,Food & Dining,258.53
+2026-10-17,Zomato,Food & Dining,651.89
+2026-10-17,BigBasket,Groceries,2543.78
+2026-10-18,Rapido,Transport,218.77
+2026-10-18,Clinic,Health & Fitness,1299.24
+2026-10-18,Uber Auto,Transport,79.24
+2026-10-19,Local Bakery,Food & Dining,610.99
+2026-10-19,Uber Auto,Transport,295.84
+2026-10-20,Local Bakery,Food & Dining,558.21
+2026-10-20,Metro Rail,Transport,278.44
+2026-10-21,RTC Bus,Transport,69.75
+2026-10-21,Swiggy,Food & Dining,282.03
+2026-10-21,Amazon,Shopping,1450.92
+2026-10-21,Swiggy,Food & Dining,666.48
+2026-10-21,Reliance Fresh,Groceries,1194.23
+2026-10-22,Rapido,Transport,121.16
+2026-10-22,Darshini Cafe,Food & Dining,453.48
+2026-10-22,Metro Rail,Transport,149.71
+2026-10-23,Flipkart,Shopping,596.88
+2026-10-23,Clinic,Health & Fitness,1292.22
+2026-10-23,Kirana Store,Groceries,591.4
+2026-10-23,RTC Bus,Transport,229.57
+2026-10-23,Cult Fit,Health & Fitness,1908.4
+2026-10-23,Clinic,Health & Fitness,684.31
+2026-10-23,Rapido,Transport,219.32
+2026-10-23,Airtel,Utilities,451.73
+2026-10-24,Swiggy,Food & Dining,720.09
+2026-10-24,Amazon,Shopping,1594.41
+2026-10-24,Zomato,Food & Dining,143.54
+2026-10-24,Reliance Fresh,Groceries,550.65
+2026-10-25,Apollo Pharmacy,Health & Fitness,2507.09
+2026-10-25,DMart,Groceries,1943.26
+2026-10-25,RTC Bus,Transport,56.06
+2026-10-26,Kirana Store,Groceries,1521.76
+2026-10-26,Cult Fit,Health & Fitness,1114.0
+2026-10-26,RTC Bus,Transport,215.49
+2026-10-27,Darshini Cafe,Food & Dining,452.74
+2026-10-27,Zudio,Shopping,2466.23
+2026-10-27,BigBasket,Groceries,1064.94
+2026-10-27,Kirana Store,Groceries,373.73
+2026-10-27,Rapido,Transport,120.57
+2026-10-27,Broadband,Utilities,1023.88
+2026-10-27,Airtel,Utilities,367.32
+2026-10-28,BigBasket,Groceries,861.9
+2026-10-28,Broadband,Utilities,1413.15
+2026-10-28,Amazon,Shopping,655.56
+2026-10-28,Metro Rail,Transport,71.86
+2026-10-28,Kirana Store,Groceries,1487.31
+2026-10-29,Cult Fit,Health & Fitness,2575.28
+2026-10-29,Clinic,Health & Fitness,1759.73
+2026-10-29,Local Bakery,Food & Dining,428.39
+2026-10-29,Electricity Board,Utilities,1119.47
+2026-10-30,Rapido,Transport,34.17
+2026-11-01,Darshini Cafe,Food & Dining,731.59
+2026-11-01,Metro Rail,Transport,108.81
+2026-11-01,Swiggy,Food & Dining,945.37
+2026-11-02,Swiggy,Food & Dining,458.07
+2026-11-02,Myntra,Shopping,1296.98
+2026-11-02,RTC Bus,Transport,219.36
+2026-11-03,Swiggy,Food & Dining,362.02
+2026-11-03,DMart,Groceries,218.85
+2026-11-03,Local Bakery,Food & Dining,127.66
+2026-11-04,Myntra,Shopping,1122.16
+2026-11-06,Rapido,Transport,106.37
+2026-11-06,Flipkart,Shopping,2027.13
+2026-11-06,DMart,Groceries,2508.66
+2026-11-07,DMart,Groceries,1968.03
+2026-11-07,BigBasket,Groceries,476.3
+2026-11-08,Myntra,Shopping,2424.13
+2026-11-09,RTC Bus,Transport,337.04
+2026-11-09,BigBasket,Groceries,668.99
+2026-11-09,Clinic,Health & Fitness,414.65
+2026-11-09,Kirana Store,Groceries,1093.51
+2026-11-09,Darshini Cafe,Food & Dining,630.51
+2026-11-09,Swiggy,Food & Dining,645.52
+2026-11-10,Flipkart,Shopping,2559.96
+2026-11-10,Jio,Utilities,727.65
+2026-11-10,Reliance Fresh,Groceries,2312.93
+2026-11-11,Zomato,Food & Dining,117.73
+2026-11-11,Cult Fit,Health & Fitness,667.71
+2026-11-11,Flipkart,Shopping,1583.62
+2026-11-11,Clinic,Health & Fitness,2071.74
+2026-11-12,BigBasket,Groceries,2124.33
+2026-11-12,Uber Auto,Transport,265.28
+2026-11-14,Zudio,Shopping,1978.7
+2026-11-14,Kirana Store,Groceries,1814.17
+2026-11-14,Metro Rail,Transport,106.45
+2026-11-14,Jio,Utilities,1603.14
+2026-11-15,Swiggy,Food & Dining,212.57
+2026-11-15,Darshini Cafe,Food & Dining,738.11
+2026-11-15,Electricity Board,Utilities,1208.06
+2026-11-16,Cult Fit,Health & Fitness,898.51
+2026-11-16,Cult Fit,Health & Fitness,1837.91
+2026-11-16,Apollo Pharmacy,Health & Fitness,1577.19
+2026-11-17,DMart,Groceries,860.14
+2026-11-17,Zomato,Food & Dining,263.59
+2026-11-17,Zomato,Food & Dining,670.51
+2026-11-17,Clinic,Health & Fitness,1349.59
+2026-11-18,Amazon,Shopping,516.76
+2026-11-18,Jio,Utilities,444.84
+2026-11-18,BigBasket,Groceries,904.02
+2026-11-18,BigBasket,Groceries,1147.28
+2026-11-18,Reliance Fresh,Groceries,1975.71
+2026-11-19,DMart,Groceries,1630.0
+2026-11-19,Kirana Store,Groceries,577.44
+2026-11-19,Amazon,Shopping,2585.34
+2026-11-19,Reliance Fresh,Groceries,2038.48
+2026-11-21,Myntra,Shopping,1170.47
+2026-11-21,RTC Bus,Transport,253.76
+2026-11-21,Cult Fit,Health & Fitness,263.87
+2026-11-22,Darshini Cafe,Food & Dining,855.67
+2026-11-22,Zudio,Shopping,2409.22
+2026-11-23,Apollo Pharmacy,Health & Fitness,697.43
+2026-11-24,Myntra,Shopping,1928.63
+2026-11-24,Rapido,Transport,130.67
+2026-11-25,BigBasket,Groceries,963.64
+2026-11-25,Metro Rail,Transport,342.96
+2026-11-25,Jio,Utilities,1789.4
+2026-11-25,Airtel,Utilities,1115.73
+2026-11-25,Darshini Cafe,Food & Dining,414.84
+2026-11-26,Rapido,Transport,286.19
+2026-11-26,Flipkart,Shopping,802.94
+2026-11-27,Myntra,Shopping,364.08
+2026-11-27,Myntra,Shopping,2263.34
