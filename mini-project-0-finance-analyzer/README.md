@@ -1,12 +1,15 @@
-# Mini-Project 0: Personal-Finance Analyzer
+# Mini-Project 0: Finance Analyzer
 
-A Python project in the `ds-journey` repository that generates 1,000 synthetic personal-finance transactions and computes spending summaries using both pure Python dictionaries and `pandas` to cross-check correctness.
+Modular Python pipeline comparing dictionary-based and `pandas`-based aggregations over deterministic synthetic transactions (`seed=42`), with automated `pytest` parity checks and a Matplotlib category report.
 
-## Project Structure
+## Folder Structure
 
 ```text
-ds-journey/
-└── mini-project-0-finance-analyzer/
-    ├── analyzer.py          # Generates 1,000 transactions & runs dict + pandas analysis
-    ├── transactions.csv     # Generated dataset (seed=42)
-    └── README.md
+mini-project-0-finance-analyzer/
+├── analyzer.py
+├── transactions.csv
+├── README.md
+├── reports/
+│   └── category_spend.png
+└── tests/
+    └── test_analyzer.py
